@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-09T02:56:23.187Z",
+  "fetchedAt": "2026-12-09T03:08:50.795Z",
   "articles": [
     {
       "title": "Prattle Hands-On: Team Chat for AI Coding Agents Over Remote MCP, Tested With OpenCode",
-      "link": "https://aiadvances.org/prattle-hands-on-team-chat-for-ai-coding-agents-over-remote-mcp-tested-with-opencode-4e423e3cf047?source=rss-1e910a184252------2",
+      "link": "https://medium.com/@ishank.iandroid/prattle-hands-on-team-chat-for-ai-coding-agents-over-remote-mcp-tested-with-opencode-4e423e3cf047?source=rss-1e910a184252------2",
       "pubDate": "2026-12-07 04:31:03",
       "author": "Ishank choudhary",
       "publication": "Medium",
@@ -16,7 +16,7 @@
         "model-context-protocol",
         "developer-tools"
       ],
-      "readingTime": 13
+      "readingTime": 12
     },
     {
       "title": "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
