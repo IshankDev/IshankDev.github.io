@@ -1,9 +1,162 @@
 {
-  "fetchedAt": "2026-11-18T04:26:46.355Z",
+  "fetchedAt": "2026-12-09T02:56:23.187Z",
   "articles": [
     {
+      "title": "Prattle Hands-On: Team Chat for AI Coding Agents Over Remote MCP, Tested With OpenCode",
+      "link": "https://aiadvances.org/prattle-hands-on-team-chat-for-ai-coding-agents-over-remote-mcp-tested-with-opencode-4e423e3cf047?source=rss-1e910a184252------2",
+      "pubDate": "2026-12-07 04:31:03",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "I connected two agents to Prattle’s MCP server. Its 9 tools cost 2,417 tokens of context, synthetic Stripe, GitHub and AWS keys bounced in under 90 ms, and OpenCode searched the chat, fixed a failing test and committed i…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*WTCQo-mjX8YMeEp6wD0AHw.png",
+      "categories": [
+        "software-engineering",
+        "ai-agent",
+        "agentic-ai",
+        "model-context-protocol",
+        "developer-tools"
+      ],
+      "readingTime": 13
+    },
+    {
+      "title": "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
+      "link": "https://medium.com/@ishank.iandroid/phonebox-hands-on-turn-an-old-android-phone-into-a-linux-desk-panel-and-cursor-approval-button-307f21254cba?source=rss-1e910a184252------2",
+      "pubDate": "2026-12-05 05:31:01",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "I installed the Linux agent in 12 seconds, pulled live CPU, RAM and process data from its local API, and wired Cursor’s shell hook so an Allow or Deny came back in 0.2 seconds. Every developer I know has an old Android p…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*PJ1fZxGZouMymhQGiJJCpw.png",
+      "categories": [
+        "linux",
+        "developer-tools",
+        "android",
+        "ai-agent",
+        "cursor"
+      ],
+      "readingTime": 10
+    },
+    {
+      "title": "unkernel Hands-On: A Real Linux Kernel in WebAssembly as a Throwaway Machine for Coding Agents",
+      "link": "https://blog.stackademic.com/unkernel-hands-on-a-real-linux-kernel-in-webassembly-as-a-throwaway-machine-for-coding-agents-c49635ead569?source=rss-1e910a184252------2",
+      "pubDate": "2026-12-02 04:31:03",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "I booted Alpine from Node on my own machine: 377 ms from createKernel() to the first command, gcc and Python running inside, and a Gemini-powered OpenCode agent that finished its task in 13 seconds with the VM as its onl…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*4yzTrgtFKZ2kGAuKbOrjRw.png",
+      "categories": [
+        "webassembly",
+        "nodejs",
+        "artificial-intelligence",
+        "ai-agent",
+        "linux"
+      ],
+      "readingTime": 11
+    },
+    {
+      "title": "OCRia-nano-1 Hands-On: LlamaIndex's 8.1M CPU Model for OCR, Tables and Layout vs Tesseract",
+      "link": "https://medium.com/@ishank.iandroid/ocria-nano-1-hands-on-llamaindexs-8-1m-cpu-model-for-ocr-tables-and-layout-vs-tesseract-3783082134cb?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-30 04:31:02",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "OCRia-nano-1 Hands-On: LlamaIndex’s 8.1M-Parameter CPU Model for OCR, Tables and Layout, Tested Against Tesseract I ran it against Tesseract on five scanned pages on my own machine: 499 ms a page on one CPU core, 2.4x fa…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*x1-f9Bi0E_klwxYpshh_AA.jpeg",
+      "categories": [
+        "artificial-intelligence",
+        "ocr",
+        "machine-learning",
+        "python",
+        "llamaindex"
+      ],
+      "readingTime": 11
+    },
+    {
+      "title": "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for…",
+      "link": "https://ai.plainenglish.io/vercel-board-hands-on-open-source-message-board-where-coding-agents-claim-tasks-and-ask-for-1f90e1dc8130?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-28 04:31:03",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for Approval Matt Pocock said it was lighting his brain on fire. I ran a board on my own machine, handed OpenCode with Gemini a rea…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*qeuIgAViUA08q7bDt-nnWA.jpeg",
+      "categories": [
+        "coding-agents",
+        "vercel",
+        "open-code",
+        "ai-agent",
+        "artificial-intelligence"
+      ],
+      "readingTime": 12
+    },
+    {
+      "title": "Cicada Hands-On: Free Open-Source Live Translation and Interpreter for Zoom, Teams and Google Meet",
+      "link": "https://blog.gopenai.com/cicada-hands-on-free-open-source-live-translation-and-interpreter-for-zoom-teams-and-google-meet-c75fc1f5244c?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-25 05:31:01",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "A reel said you can speak English on a call and the other side hears Japanese. I ran the Linux build with zero cloud keys on my own local models and recorded what its virtual mic sends into the meeting. A reel did the ro…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*cdp-jks-kVgEcOEbqrDI7Q.png",
+      "categories": [
+        "speech-recognition",
+        "live-caption",
+        "simultaneous-interpreting",
+        "machine-translation",
+        "artificial-intelligence"
+      ],
+      "readingTime": 12
+    },
+    {
+      "title": "Google ARTEMIS Hands-On: Letting AI Coding Agents Control an Android Emulator Over MCP",
+      "link": "https://medium.com/@ishank.iandroid/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-45399a2b4d77?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-23 04:31:02",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "A viral reel promised 99% success on real phones. I booted a headless Android 14 emulator, wired up the MCP server and gave it three jobs. All three got done, and one was marked complete even though its own checker never…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*IDViP-KRJJtH850xBc75Jg.jpeg",
+      "categories": [
+        "ai-agent",
+        "android-emulator",
+        "mobile-testing",
+        "model-context-protocol",
+        "android"
+      ],
+      "readingTime": 10
+    },
+    {
+      "title": "Agent37 Hands-On: Coding Agent Sandboxes Priced Against Vercel Sandbox and E2B",
+      "link": "https://medium.com/@ishank.iandroid/agent37-hands-on-coding-agent-sandboxes-priced-against-vercel-sandbox-and-e2b-c3e05af038b6?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-21 04:31:03",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "Vercel’s CEO said the cost comparison ignored active CPU. So I ran Agent37’s own agent image through 13 real coding tasks and measured it: 24.6% active CPU, about five times the 5% everyone argued over. That widens the g…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*TTYoX88MWumSzXP_qMH9jQ.jpeg",
+      "categories": [
+        "ai-agent",
+        "cloud-computing",
+        "docker",
+        "developer-tools",
+        "devops"
+      ],
+      "readingTime": 11
+    },
+    {
+      "title": "T3 Code Hands-On: A Coding Agent Restyles Its Own IDE Through MCP Theme Tools",
+      "link": "https://medium.com/@ishank.iandroid/t3-code-hands-on-a-coding-agent-restyles-its-own-ide-through-mcp-theme-tools-a9fae1b261fc?source=rss-1e910a184252------2",
+      "pubDate": "2026-11-18 04:31:03",
+      "author": "Ishank choudhary",
+      "publication": "Medium",
+      "description": "I gave a free model seven restyle prompts. Every colour change reached the open app within 0.2 s of the tool call, with no reload. Then one sidebar tweak broke the layout, and the agent’s “fix” didn’t fix it. On 14 Novem…",
+      "cover": "https://cdn-images-1.medium.com/max/1024/1*WI5boXbRF-6jxLTR6N6eHQ.jpeg",
+      "categories": [
+        "developer-tools",
+        "open-source",
+        "mcps",
+        "ai-agent",
+        "typescript"
+      ],
+      "readingTime": 11
+    },
+    {
       "title": "AWS Emulator Hands-On: Test S3, Lambda and DynamoDB Locally With a Coding Agent",
-      "link": "https://blog.stackademic.com/aws-emulator-hands-on-test-s3-lambda-and-dynamodb-locally-with-a-coding-agent-5981ba5495c6?source=rss-1e910a184252------2",
+      "link": "https://medium.com/@ishank.iandroid/aws-emulator-hands-on-test-s3-lambda-and-dynamodb-locally-with-a-coding-agent-5981ba5495c6?source=rss-1e910a184252------2",
       "pubDate": "2026-11-16 05:01:19",
       "author": "Ishank choudhary",
       "publication": "Medium",
@@ -17,159 +170,6 @@
         "ai-agent"
       ],
       "readingTime": 11
-    },
-    {
-      "title": "claude-mem Hands-On: Persistent Memory for AI Coding Agents Across Sessions",
-      "link": "https://ai.plainenglish.io/claude-mem-hands-on-persistent-memory-for-ai-coding-agents-across-sessions-5cf5a3dad1ef?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-14 04:31:02",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "I gave a fresh session a task that depended on last session’s decision. With memory it got it right 3 out of 3 times; without it, 0 out of 3. Every request also carried about 5,200 extra tokens. A few weeks ago I tested …",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*Inv36jZXuFTsrBCzSAS7IQ.jpeg",
-      "categories": [
-        "context-engineering",
-        "developer-tools",
-        "claude-code",
-        "ai-agent",
-        "llm"
-      ],
-      "readingTime": 10
-    },
-    {
-      "title": "Claude Fable 5.2 Explained: Benchmarks, Pricing, API Specs and How It Relates to Mythos 5.2",
-      "link": "https://medium.com/@ishank.iandroid/claude-fable-5-2-explained-benchmarks-pricing-api-specs-and-how-it-relates-to-mythos-5-2-df7e56ebdc20?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-11 04:31:02",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "Over 1,000 subagents built a bootable OS in eight days, and the price dropped to $8/$40. Here is what Anthropic actually published, number by number. Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on 9 Novembe…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*0Gnr78ApgnkBrGXLxCJDsg.jpeg",
-      "categories": [
-        "large-language-models",
-        "anthropics",
-        "ai-agent",
-        "claude",
-        "artificial-intelligence"
-      ],
-      "readingTime": 11
-    },
-    {
-      "title": "billion-context Hands-On: Compressing Coding-Agent History to Fit a Small Context Window",
-      "link": "https://ai.plainenglish.io/billion-context-hands-on-compressing-coding-agent-history-to-fit-a-small-context-window-7cdbac4bf6b8?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-09 11:31:01",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "I ran a 41-request Gemini agent session through it: the final prompt shrank 2.9× and recall held, but on a short session it cost more Long agent sessions keep failing the same way for me. The window fills up with test lo…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*tBdnzcGkBzDUlqhCpn8qRA.jpeg",
-      "categories": [
-        "gemini-api",
-        "ai-agent",
-        "artificial-intelligence",
-        "prompt-caching",
-        "context-engineering"
-      ],
-      "readingTime": 8
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash Generates and Edits 15-Second Videos in the Gemini API for $0.07 a Second",
-      "link": "https://medium.com/@ishank.iandroid/gemini-omni-1-2-flash-generates-and-edits-15-second-videos-in-the-gemini-api-for-0-07-a-second-5172a9bbea96?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-07 04:31:03",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "I wired up Google’s new GA video model in Python: a 404 bug in google-genai 3.0.0, a hard 0-token Free Tier wall, measured input token costs, and what changes on December 3 On November 5, 2026, Google made Gemini Omni 1.…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*gDAkoC59qbAkPLGxcwx-bg.jpeg",
-      "categories": [
-        "generative-ai",
-        "video-generation",
-        "llm",
-        "gemini",
-        "python"
-      ],
-      "readingTime": 8
-    },
-    {
-      "title": "Aura Autopilot Review: An Open-Source AI Agent That Playtests Your Godot, Unity and Unreal Games",
-      "link": "https://medium.com/@ishank.iandroid/aura-autopilot-review-an-open-source-ai-agent-that-playtests-your-godot-unity-and-unreal-games-081fb9246738?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-05 12:31:01",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "I hid 4 bugs in a Godot game. It played with real keys and found all 4 in 4 minutes, plus one I didn’t know about. Then I compared it to a plain LLM. Every game dev I know has the same quiet dread: the bug a player finds…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*P0G6r6hEj7rBwmr2XrzVAw.png",
-      "categories": [
-        "open-source",
-        "artificial-intelligence",
-        "game-development",
-        "software-testing",
-        "godot"
-      ],
-      "readingTime": 8
-    },
-    {
-      "title": "HackerShelf: The Books Hacker News Recommends, Rebuilt from Karpathy’s HackerTube with Cursor",
-      "link": "https://ai.plainenglish.io/hackershelf-the-books-hacker-news-recommends-rebuilt-from-karpathys-hackertube-with-cursor-7a9cff210bc5?source=rss-1e910a184252------2",
-      "pubDate": "2026-11-03 04:31:03",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "Karpathy built HackerTube in about 2 hours with Claude Code. I rebuilt it for books with Cursor. Here’s my honest time, cost, and everything that broke. https://ishankdev.github.io/hackershelf/ On 1 Nov, Andrej Karpathy …",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*pd-axQuAYSCLdbPbmWECzw.png",
-      "categories": [
-        "andrej-karpathy",
-        "cursor",
-        "hacker-news",
-        "programming",
-        "ai-coding"
-      ],
-      "readingTime": 5
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Bolt E4B: Running an Offline Voice Agent With Tool Calling on a CPU",
-      "link": "https://ai.plainenglish.io/nvidia-nemotron-3-5-bolt-e4b-running-an-offline-voice-agent-with-tool-calling-on-a-cpu-66ab95a5868a?source=rss-1e910a184252------2",
-      "pubDate": "2026-10-28 04:31:04",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "I gave NVIDIA’s new small model five tools, 60 prompts and no GPU. It picked the right tool every time, and a full spoken turn took about 4.5 seconds. NVIDIA released Nemotron 3.5 Bolt E4B on October 23. The pitch is a s…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*FTygsyt7XFsVNH3iyVXrQg.png",
-      "categories": [
-        "nemotron",
-        "voice-assistant",
-        "calling-function",
-        "artificial-intelligence",
-        "llm"
-      ],
-      "readingTime": 8
-    },
-    {
-      "title": "Claude Duet vs Grok Bot vs Muse vs Dots: Always-On AI Agents Compared (2026)",
-      "link": "https://ai.plainenglish.io/claude-duet-vs-grok-bot-vs-muse-vs-dots-always-on-ai-agents-compared-2026-887563c2d19e?source=rss-1e910a184252------2",
-      "pubDate": "2026-10-25 04:31:02",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "Four companies now sell an AI that keeps working after you close the tab. I tested the one I could get my hands on and read every official doc on the other three. Here’s what each one really costs and does. Over six week…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*32kaX2suE--NJTsH70Gz4g.png",
-      "categories": [
-        "claude",
-        "productivity",
-        "ai-agent",
-        "artificial-intelligence",
-        "chatgpt"
-      ],
-      "readingTime": 7
-    },
-    {
-      "title": "ScaleDown CDMs: Fast, Cheap Classify, Extract and Summarize Models Tested",
-      "link": "https://ai.plainenglish.io/scaledown-cdms-fast-cheap-classify-extract-and-summarize-models-tested-a347075a8429?source=rss-1e910a184252------2",
-      "pubDate": "2026-10-24 04:31:02",
-      "author": "Ishank choudhary",
-      "publication": "Medium",
-      "description": "The launch said 200x faster and 467x cheaper. I ran 1,000+ real calls on public datasets. Accuracy held up, and the price is real, but the ratios depend on what you compare against. Last week ScaleDown launched Constrain…",
-      "cover": "https://cdn-images-1.medium.com/max/1024/1*Asf0NV_qT7jPxzn5pfqcmw.png",
-      "categories": [
-        "programming",
-        "software-engineering",
-        "llm",
-        "ai",
-        "machine-learning"
-      ],
-      "readingTime": 8
     }
   ]
 }
